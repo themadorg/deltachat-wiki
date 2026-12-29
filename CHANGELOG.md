@@ -1,3 +1,7 @@
+## [1.12.1](https://github.com/themadorg/deltachat-wiki/compare/v1.12.0...v1.12.1) (2026-12-29)
+
+- fix: add DeltaCat client screenshots ([5276b35](https://github.com/themadorg/deltachat-wiki/commit/5276b35af72aec005c48dc2c01efd9f152b21650))
+
 ## [1.12.0](https://github.com/themadorg/deltachat-wiki/compare/v1.11.0...v1.12.0) (2026-12-22)
 
 - fix(i18n): update chatmail and madmail server docs ([760a25d](https://github.com/themadorg/deltachat-wiki/commit/760a25d688684cca41c26e04e25c79e3d7c86881))

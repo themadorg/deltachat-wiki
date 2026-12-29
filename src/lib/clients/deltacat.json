@@ -8,8 +8,8 @@
   "core": "chatmail",
   "integration": "deltachat-rpc-server (JSON-RPC)",
   "logo": "/clients/logos/deltacat.svg",
-  "requirements": "Python 3.10+ · PySide6 6.8+ · deltachat-rpc-server",
-  "stack": "Python · Qt · QML",
+  "requirements": "Python 3.10+ \u00b7 PySide6 6.8+ \u00b7 deltachat-rpc-server",
+  "stack": "Python \u00b7 Qt \u00b7 QML",
   "license": "GPL-3.0",
   "source": "https://github.com/aylen384/deltacat",
   "features": [
@@ -17,5 +17,17 @@
     "camera",
     "rpc"
   ],
-  "screenshots": []
+  "screenshots": [
+    "/clients/gallery/deltacat/01-hogwarts-chat-list.jpg",
+    "/clients/gallery/deltacat/02-gryffindor-common-room.jpg",
+    "/clients/gallery/deltacat/03-hermione-photo-and-reply.jpg",
+    "/clients/gallery/deltacat/04-the-daily-prophet.jpg",
+    "/clients/gallery/deltacat/05-dumbledores-army.jpg",
+    "/clients/gallery/deltacat/06-prongs-and-sirius.jpg",
+    "/clients/gallery/deltacat/07-weasleys-wizard-wheezes.jpg",
+    "/clients/gallery/deltacat/08-global-search.jpg",
+    "/clients/gallery/deltacat/09-in-chat-message-search.jpg",
+    "/clients/gallery/deltacat/10-great-hall-photo-viewer.jpg",
+    "/clients/gallery/deltacat/11-live-hogwarts-house-cup.jpg"
+  ]
 }

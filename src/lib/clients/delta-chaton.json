@@ -1,0 +1,34 @@
+{
+  "slug": "delta-chaton",
+  "name": "Delta Chaton",
+  "publisher": "s1m",
+  "platforms": [
+    "Android"
+  ],
+  "core": "chatmail",
+  "integration": "JNI",
+  "requirements": "Android 5.0+",
+  "stack": "Java · Android SDK",
+  "packages": "APK · Obtainium",
+  "license": "GPL-3.0-or-later",
+  "source": "https://codeberg.org/s1m/delta-chaton",
+  "download": "https://codeberg.org/s1m/delta-chaton/releases/latest",
+  "more": "https://unifiedpush.org/",
+  "about": "delta_chaton_about",
+  "features": [
+    "unifiedpush",
+    "profiles",
+    "devices",
+    "calls",
+    "webxdc",
+    "groups"
+  ],
+  "logo": "/clients/logos/delta-chaton.png",
+  "screenshots": [
+    "/clients/gallery/dcandroid-1.png",
+    "/clients/gallery/dcandroid-2.png",
+    "/clients/gallery/dcandroid-3.png",
+    "/clients/gallery/dcandroid-4.png",
+    "/clients/gallery/dcandroid-5.png"
+  ]
+}

@@ -155,6 +155,8 @@
     "client_all_downloads": "همهٔ دانلودها",
     "client_download": "دریافت برنامه",
     "client_more": "اطلاعات بیشتر",
+    "client_delta_chaton_about": "Delta Chaton انشعابی موقت از دلتا چت برای اندروید است که اعلان‌های UnifiedPush را اضافه می‌کند. نگه‌دارنده قصد دارد پس از اضافه شدن پشتیبانی از UnifiedPush به دلتا چت، توسعهٔ این انشعاب را متوقف کند.",
+    "client_unifiedpush": "اعلان‌های فوری از طریق UnifiedPush",
     "client_profiles": "چند پروفایل در یک برنامه",
     "client_devices": "همگام‌سازی پروفایل بین دستگاه‌ها",
     "client_calls": "تماس صوتی و تصویری دونفره",

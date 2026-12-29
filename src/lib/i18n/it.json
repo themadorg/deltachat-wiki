@@ -155,6 +155,8 @@
     "client_all_downloads": "Tutti i download",
     "client_download": "Ottieni l'app",
     "client_more": "Maggiori informazioni",
+    "client_delta_chaton_about": "Delta Chaton è un fork temporaneo di Delta Chat per Android che aggiunge le notifiche tramite UnifiedPush. Chi lo mantiene prevede di interromperne lo sviluppo quando Delta Chat integrerà il supporto per UnifiedPush.",
+    "client_unifiedpush": "Notifiche push tramite UnifiedPush",
     "client_profiles": "Più profili in un'unica app",
     "client_devices": "Sincronizza un profilo su più dispositivi",
     "client_calls": "Chiamate vocali e video uno-a-uno",

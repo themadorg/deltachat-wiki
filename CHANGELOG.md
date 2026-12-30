@@ -1,3 +1,7 @@
+## [1.13.0](https://github.com/themadorg/deltachat-wiki/compare/v1.12.1...v1.13.0) (2026-12-30)
+
+- feat: invite community client maintainers to update profiles ([7d3a003](https://github.com/themadorg/deltachat-wiki/commit/7d3a003ec9dbec648964243ae80327024b1ab373))
+
 ## [1.12.1](https://github.com/themadorg/deltachat-wiki/compare/v1.12.0...v1.12.1) (2026-12-29)
 
 - fix: add DeltaCat client screenshots ([5276b35](https://github.com/themadorg/deltachat-wiki/commit/5276b35af72aec005c48dc2c01efd9f152b21650))

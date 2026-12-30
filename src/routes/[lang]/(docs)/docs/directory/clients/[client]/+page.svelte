@@ -146,6 +146,13 @@
 				{#if images.length > 1}<span dir="ltr" aria-live="polite">{slide + 1} / {images.length}</span>{/if}
 			</figcaption>
 			</figure>
+			{#if client.screenshotDownloads?.length}
+				<ul class="screenshot-downloads">
+					{#each client.screenshotDownloads as archive}
+						<li><a href={archive} download dir="ltr">{archive.split('/').pop()}</a></li>
+					{/each}
+				</ul>
+			{/if}
 			{/if}
 			<h2>{i18n.t('client_features')}</h2>
 			<ul>
@@ -229,6 +236,16 @@
 {/if}
 
 <style>
+	.screenshot-downloads {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.35rem 1rem;
+		margin-block: 0.75rem 1.5rem;
+		padding: 0;
+		list-style: none;
+	}
+	.screenshot-downloads a { text-decoration: underline; }
+
 	.maintainer-invite {
 		width: min(62rem, calc(100% - 2rem));
 		margin: 2rem auto 0;

@@ -29,5 +29,9 @@
     "/clients/gallery/deltacat/09-in-chat-message-search.jpg",
     "/clients/gallery/deltacat/10-great-hall-photo-viewer.jpg",
     "/clients/gallery/deltacat/11-live-hogwarts-house-cup.jpg"
+  ],
+  "screenshotDownloads": [
+    "/clients/downloads/DeltaCat-Hogwarts-Screenshots.zip",
+    "/clients/downloads/DeltaCat-Screenshot-Creator.zip"
   ]
 }

@@ -30,6 +30,18 @@
     "/clients/parla.png",
     "/clients/gallery/parla-overview.png",
     "/clients/gallery/audio-player-mobile.png",
-    "/clients/gallery/welcome-dark.png"
+    "/clients/gallery/welcome-dark.png",
+    "/clients/gallery/parla/01-gryffindor-common-room.jpg",
+    "/clients/gallery/parla/02-hermione-great-hall.jpg",
+    "/clients/gallery/parla/03-daily-prophet.jpg",
+    "/clients/gallery/parla/04-in-chat-search.jpg",
+    "/clients/gallery/parla/05-appearance-settings.jpg",
+    "/clients/gallery/parla/06-great-hall-viewer.jpg",
+    "/clients/gallery/parla/07-group-details.jpg",
+    "/clients/gallery/parla/08-chat-gallery.jpg"
+  ],
+  "screenshotDownloads": [
+    "/clients/downloads/Parla-Hogwarts-Screenshots.zip",
+    "/clients/downloads/Parla-Screenshot-Code.zip"
   ]
 }

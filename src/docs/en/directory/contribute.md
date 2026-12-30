@@ -27,6 +27,8 @@ Replace the example’s name, publisher, platform list, source URL, and technica
 
 Put logos in `static/clients/logos/` and screenshots in `static/clients/gallery/`. In the JSON, use paths like `/clients/gallery/my-client.png`. The first screenshot is the cover. Use `[]` if you have none. Remove private details from screenshots.
 
+To send screenshots as individual Delta Chat photos with the Sigma CLI, use the [Sigma photo sender ZIP](/clients/downloads/Sigma-Photo-Sender.zip) and follow its README.
+
 If you’re working locally, run `bun install`, `bun run check`, then `bun run dev`. Check the listing and open the client profile.
 
 ## 4. Open a pull request

@@ -20,5 +20,21 @@
     "notify",
     "backup"
   ],
-  "screenshots": []
+  "screenshots": [
+    "/clients/gallery/parla-viva/01-gryffindor-common-room.jpg",
+    "/clients/gallery/parla-viva/02-hermione-photo-and-reply.jpg",
+    "/clients/gallery/parla-viva/03-great-hall-image-previewer.jpg",
+    "/clients/gallery/parla-viva/04-the-daily-prophet.jpg",
+    "/clients/gallery/parla-viva/05-chat-files-drawer.jpg",
+    "/clients/gallery/parla-viva/06-files-and-media.jpg",
+    "/clients/gallery/parla-viva/07-contact-profile.jpg",
+    "/clients/gallery/parla-viva/08-appearance-settings.jpg",
+    "/clients/gallery/parla-viva/09-dark-pine-group-chat.jpg",
+    "/clients/gallery/parla-viva/10-in-chat-search.jpg",
+    "/clients/gallery/parla-viva/11-profile-switcher.jpg",
+    "/clients/gallery/parla-viva/12-dumbledores-army.jpg"
+  ],
+  "screenshotDownloads": [
+    "/clients/downloads/Parla-Viva-Hogwarts-Screenshots.zip"
+  ]
 }

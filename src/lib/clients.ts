@@ -22,6 +22,7 @@ export interface Client {
 	terminalBadge?: boolean;
 	screenshots: string[];
 	screenshotSource?: string;
+	screenshotDownloads?: string[];
 	requirements?: string;
 	packages?: string;
 	license?: string;

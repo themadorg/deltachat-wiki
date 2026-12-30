@@ -16,5 +16,15 @@
     "emailChat",
     "kde"
   ],
-  "screenshots": []
+  "screenshots": [
+    "/clients/gallery/aerogram/01-hogwarts-conversations.jpg",
+    "/clients/gallery/aerogram/02-gryffindor-message-reader.jpg",
+    "/clients/gallery/aerogram/03-hermione-attachment.jpg",
+    "/clients/gallery/aerogram/04-settings.jpg",
+    "/clients/gallery/aerogram/05-add-account.jpg",
+    "/clients/gallery/aerogram/06-demo-inbox.jpg"
+  ],
+  "screenshotDownloads": [
+    "/clients/downloads/Aerogram-Hogwarts-Screenshots.zip"
+  ]
 }

@@ -17,6 +17,13 @@
 
 	let { data }: PageProps = $props();
 	const client = $derived(data.client);
+	const showMaintainerInvite = $derived(
+		client.slug !== 'deltagram' && !client.source.toLowerCase().startsWith('https://github.com/deltachat/')
+	);
+	const maintainerIssue = $derived(
+		'https://github.com/themadorg/deltachat-wiki/issues/new?title=' +
+		encodeURIComponent(client.name + ' directory profile')
+	);
 	const olderClient = $derived(!!client.lastCommit || isInactiveClient(client)
 		|| client.status === 'archived' || client.status === 'historical');
 	const commits: Record<string, { committed?: string }> = activity;
@@ -205,6 +212,16 @@
 			{/if}
 		</section>
 	</div>
+	{#if showMaintainerInvite}
+		<aside class="maintainer-invite">
+			<h2>{i18n.t('client_maintainer_invite_title')}</h2>
+			<p>{i18n.t('client_maintainer_invite_text')}</p>
+			<div class="maintainer-links">
+				<a href={maintainerIssue}>{i18n.t('client_maintainer_invite_issue')} <ArrowUpRight size={16} aria-hidden="true" /></a>
+				<a href="/{i18n.lang}/docs/directory/contribute">{i18n.t('client_maintainer_invite_pr')} <ArrowUpRight size={16} aria-hidden="true" /></a>
+			</div>
+		</aside>
+	{/if}
 </article>
 
 {#if images.length}
@@ -212,6 +229,15 @@
 {/if}
 
 <style>
+	.maintainer-invite {
+		width: min(62rem, calc(100% - 2rem));
+		margin: 2rem auto 0;
+		padding-block-start: 1.25rem;
+		border-block-start: 1px solid var(--border);
+	}
+	.maintainer-invite p { margin-block: 0.4rem 0.75rem; color: var(--text-muted); }
+	.maintainer-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+
 	.profile-cover {
 		padding-block: clamp(1rem, 3vw, 2rem);
 		margin-block-end: 1.5rem;

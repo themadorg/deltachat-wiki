@@ -25,6 +25,7 @@
     import { config } from "../../../config";
     import snapshot from "$lib/clientStars.json";
     import Logo from "$lib/components/Logo.svelte";
+    import Wordmark from "$lib/components/Wordmark.svelte";
 
     let { children } = $props();
     const i18n = getI18n();
@@ -227,13 +228,11 @@
                         {/if}
                     </button>
 
-                    <a href="/{i18n.lang}" class="logo">
+                    <a href="/{i18n.lang}" class="logo wiki-brand">
                         <div class="logo-icon">
                             <Logo size={24} class="header-logo-img" />
                         </div>
-                        <span class="logo-text"
-                            >{i18n.t("brand_logo_text")}</span
-                        >
+                        <span class="logo-text"><Wordmark /></span>
                     </a>
                 </div>
 
@@ -455,7 +454,6 @@
     .logo {
         display: flex;
         align-items: center;
-        gap: 0.5rem;
         text-decoration: none;
         color: var(--text);
         font-weight: 700;
@@ -469,7 +467,6 @@
     }
 
     :global(.header-logo-img) {
-        width: 24px;
         height: 24px;
         color: var(--primary);
     }

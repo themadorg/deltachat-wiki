@@ -6,6 +6,7 @@
     import { Languages, Sun, Moon } from "@lucide/svelte";
     import LanguageModal from "$lib/components/modals/LanguageModal.svelte";
     import Logo from "$lib/components/Logo.svelte";
+    import Wordmark from "$lib/components/Wordmark.svelte";
 
     let { children } = $props();
     const i18n = getI18n();
@@ -24,11 +25,11 @@
 <div class="pages-layout">
     <nav class="top-nav" class:scrolled>
         <div class="nav-content">
-            <a href="/{i18n.lang}" class="logo">
+            <a href="/{i18n.lang}" class="logo wiki-brand">
                 <span class="icon">
                     <Logo size={32} class="page-header-logo-img" />
                 </span>
-                <span class="text">{i18n.t("brand_logo_text")}</span>
+                <Wordmark />
             </a>
             <div class="nav-right">
                 <div class="links">
@@ -78,7 +79,7 @@
 
 <style>
     .pages-layout {
-        --nav-height: 64px;
+        --nav-height: 72px;
         display: flex;
         flex-direction: column;
         min-height: 100vh;
@@ -126,7 +127,6 @@
     .logo {
         display: flex;
         align-items: center;
-        gap: 0.75rem;
         text-decoration: none;
         font-weight: 850;
         font-size: 1.3rem;
@@ -153,7 +153,6 @@
     }
 
     :global(.page-header-logo-img) {
-        width: 32px;
         height: 32px;
         color: var(--primary);
     }

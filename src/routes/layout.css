@@ -16,6 +16,8 @@
   --text-body: #cbd5e1;
   --bg-elevated: #182233;
   --text-muted: #94a3b8;
+  --wordmark-bg: #333333;
+  --wordmark-subtitle: #ff7b82;
   --primary: #34d399;
   --primary-rgb: 52, 211, 153;
   --primary-fg: #090e17;
@@ -42,6 +44,8 @@
   --bg-elevated: #f1f5f9;
   --accent: #0e7490;
   --text-muted: #596b82;
+  --wordmark-bg: #ededed;
+  --wordmark-subtitle: #ae222b;
   --primary: #047857;
   --primary-rgb: 4, 120, 87;
   --primary-fg: #ffffff;
@@ -53,6 +57,20 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+.wiki-brand {
+  --wordmark-spacing: 0.875rem;
+  width: fit-content;
+  padding: var(--wordmark-spacing);
+  column-gap: var(--wordmark-spacing);
+  background-color: var(--wordmark-bg);
+}
+
+.wiki-brand svg {
+  width: auto;
+  aspect-ratio: 840 / 1460;
+  flex-shrink: 0;
 }
 
 body {

@@ -3,6 +3,7 @@
     import { getI18n } from "$lib/i18n.svelte";
     import { theme } from "$lib/theme.svelte";
     import Logo from "$lib/components/Logo.svelte";
+    import Wordmark from "$lib/components/Wordmark.svelte";
     import SEO from "$lib/components/SEO.svelte";
 
     let { data } = $props();
@@ -21,9 +22,9 @@
                 <span>{i18n.lang === "fa" ? "بازگشت به RFCها" : "RFCs"}</span>
             </a>
 
-            <a href="/{i18n.lang}" class="brand">
+            <a href="/{i18n.lang}" class="brand wiki-brand">
                 <Logo size={22} />
-                <span>{i18n.t("brand_logo_text")}</span>
+                <span><Wordmark /></span>
             </a>
 
             <div class="header-actions">
@@ -107,7 +108,6 @@
     .brand {
         display: inline-flex;
         align-items: center;
-        gap: 0.5rem;
         color: var(--primary);
         text-decoration: none;
         font-weight: 700;

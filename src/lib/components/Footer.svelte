@@ -2,6 +2,7 @@
     import { getI18n } from "$lib/i18n.svelte";
     import { config } from "../../config";
     import Logo from "./Logo.svelte";
+    import Wordmark from "./Wordmark.svelte";
     import { Github, ExternalLink } from "@lucide/svelte";
 
     const i18n = getI18n();
@@ -11,9 +12,9 @@
     <div class="footer-container">
         <div class="footer-main">
             <div class="brand-section">
-                <a href="/{i18n.lang}" class="footer-logo">
+                <a href="/{i18n.lang}" class="footer-logo wiki-brand">
                     <Logo size={28} />
-                    <span class="logo-text">{i18n.t("brand_logo_text")}</span>
+                    <Wordmark />
                 </a>
                 <p class="brand-tagline">
                     {i18n.t("hero_subtitle")}
@@ -118,7 +119,6 @@
     .footer-logo {
         display: flex;
         align-items: center;
-        gap: 0.75rem;
         text-decoration: none;
         color: var(--text);
         font-weight: 800;

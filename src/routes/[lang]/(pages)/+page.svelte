@@ -193,7 +193,7 @@
 			</div>
 		{/each}
 		<div class="hero-content">
-			<div class="hero-badge">{i18n.t("hero_badge")}</div>
+			<div class="hero-badge"><span>{i18n.t("hero_badge")}</span></div>
 			<h1>{@html i18n.t("hero_title")}</h1>
 			<p class="subtitle">{i18n.t("hero_subtitle")}</p>
 
@@ -523,6 +523,12 @@
 		color: var(--text-muted);
 		font-size: 0.875rem;
 		margin-bottom: 1.25rem;
+	}
+
+	.hero-badge span {
+		padding: 0.25rem 0.75rem;
+		background-color: #b91c1c;
+		color: #fff;
 	}
 
 	.hero-badge::before, .hero-badge::after {

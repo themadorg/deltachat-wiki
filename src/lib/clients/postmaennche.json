@@ -19,5 +19,14 @@
     "voicePolls",
     "devices"
   ],
-  "screenshots": []
+  "screenshots": [
+    "/clients/gallery/postmaennche/01-gryffindor-common-room.jpg",
+    "/clients/gallery/postmaennche/02-group-details.jpg",
+    "/clients/gallery/postmaennche/03-hermione-great-hall.jpg",
+    "/clients/gallery/postmaennche/04-great-hall-photo-viewer.jpg",
+    "/clients/gallery/postmaennche/05-settings.jpg",
+    "/clients/gallery/postmaennche/06-dark-mode-group.jpg",
+    "/clients/gallery/postmaennche/07-mobile-chat-list.jpg",
+    "/clients/gallery/postmaennche/08-mobile-photo-chat.jpg"
+  ]
 }
